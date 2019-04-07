@@ -1,4 +1,8 @@
-# Bienvenido a la Wiki del Repositorio ED
+# Esto es una wiki sobre cómo usar Markdown
 
-Este repositorio contiene clases de Java
-
+Esto es el primer párrafo
+Si al final de la línea no ponemos doble espacio aparece en la misma línea  
+Al final de la línea anterior sí he puesto dos espacios  
+  
+  
+Detrás de las tres líneas anteriores he puesto dos espacios en blanco.
