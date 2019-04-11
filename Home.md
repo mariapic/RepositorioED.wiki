@@ -39,7 +39,7 @@ Listas con orden:
 Ejemplo de código:
 
 `while (continuar) {`  
-`    System.out.println("ejecutando");`  
+`System.out.println("ejecutando");`  
 `}`  
 
 Otro ejemplo de código:
