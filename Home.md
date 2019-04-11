@@ -37,7 +37,4 @@ Listas con orden:
     1. segundo elemento anidado
 
 
-
-
-
-> Esto es un texto que representa una cita
+> > Esto es un texto que representa una cita
