@@ -38,9 +38,9 @@ Listas con orden:
 
 Ejemplo de código:
 
-`while (continuar) {`
-    `System.out.println("ejecutando");`
-`}`
+`while (continuar) {`  
+    `System.out.println("ejecutando");`  
+`}`  
 
 Otro ejemplo de código:
 ~~~
