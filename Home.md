@@ -23,4 +23,21 @@ Al final de la línea anterior sí he puesto dos espacios.
   
 Detrás de las tres líneas anteriores he puesto dos espacios en blanco. Sin embargo solo se ve como si hubiera una sola línea.
 
+Listas sin orden:
+* un elemento
++ otro elemento
+- y otro elemento
+    * elemento anidado
+
+Listas con orden:
+1. primer elemento
+2. segundo elemento
+1. tercer elemento
+    1. primer elemento anidado
+    1. segundo elemento anidado
+
+
+
+
+
 > Esto es un texto que representa una cita
