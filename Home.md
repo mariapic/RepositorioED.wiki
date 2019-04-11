@@ -36,5 +36,18 @@ Listas con orden:
     1. primer elemento anidado
     1. segundo elemento anidado
 
+Ejemplo de código:
 
-> > Esto es un texto que representa una cita
+`while (continuar) {`
+    `System.out.println("ejecutando");`
+`}`
+
+Otro ejemplo de código:
+~~~
+for (int i=0; i < 10; i++) {
+    System.out.println(i);
+}
+~~~
+
+
+> Esto es un texto que representa una cita
