@@ -57,9 +57,11 @@ Este párrafo está entre líneas horizontales de asteriscos
 ***
 
 ---
-Este párrafo está entre líneas horizontales de guiones  
+Este párrafo está entre líneas horizontales de guiones. Al poner tres guiones detrás del párrafo interpreta que es un encabezado 2
 ---
 
 ___
 Este párrafo está entre líneas horizontales de guiones bajos
 ___
+
+
