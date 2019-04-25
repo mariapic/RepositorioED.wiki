@@ -65,3 +65,17 @@ Este párrafo está entre líneas horizontales de guiones bajos
 ___
 
 
+
+**Texto en negrita**
+_Texto en cursiva_
+_**Texto en negrita y cursiva**_
+***Otro texto en negrita y cursiva***
+__Texto en negrita__
+
+
+
+
+
+
+
+
