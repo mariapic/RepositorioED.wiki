@@ -39,7 +39,7 @@ Listas con orden:
 Ejemplo de código:
 
 `while (continuar) {`  
-     `System.out.println("ejecutando");`  
+`System.out.println("ejecutando");`  
 `}`  
 
 Otro ejemplo de código:
@@ -76,6 +76,9 @@ __Texto en negrita__
 Este texto incluye dos enlaces, uno por referencia y otro en línea, página de información del CFGS [Desarrollo de Aplicaciones Multiplataforma][DAM] de la [UEM](https://universidadeuropea.es/)
 
 [DAM]:https://universidadeuropea.es/madrid/titulacion/tecnico-superior-desarrollo-aplicaciones-multiplataforma
+
+A continuación vamos a incluir una imagen:
+![](https://github.com/mariapic/PruebasWindowBuilder/blob/master/imagenes/Captura.PNG)
 
 
 
