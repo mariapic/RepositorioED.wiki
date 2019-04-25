@@ -73,6 +73,18 @@ _**Texto en negrita y cursiva**_
 __Texto en negrita__
 
 
+Este texto incluye dos enlaces, uno por referencia y otro en línea, página de información del CFGS [Desarrollo de Aplicaciones Multiplataforma][DAM] de la [UEM](https://universidadeuropea.es/)
+
+[DAM]:https://universidadeuropea.es/madrid/titulacion/tecnico-superior-desarrollo-aplicaciones-multiplataforma
+
+
+
+
+
+
+
+
+
 
 
 
