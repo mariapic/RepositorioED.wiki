@@ -51,3 +51,7 @@ for (int i=0; i < 10; i++) {
 
 
 > Esto es un texto que representa una cita
+
+*** 
+Este párrafo está entre líneas horizontales
+---
